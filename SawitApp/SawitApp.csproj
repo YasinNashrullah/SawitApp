@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7A3B9C10-4D2E-4F65-8A1B-3C5D7E9F0A12}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SawitApp</RootNamespace>
+    <AssemblyName>SawitApp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Koneksi.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Akses.cs" />
+    <Compile Include="Validasi.cs" />
+    <Compile Include="Forms\Login\FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Login\FormLogin.Designer.cs">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Login\FormDaftar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Login\FormDaftar.Designer.cs">
+      <DependentUpon>FormDaftar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Laporan\FormLaporan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Laporan\FormLaporan.Designer.cs">
+      <DependentUpon>FormLaporan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Forms\JenisBiaya\FormEntriJenisBiaya.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\JenisBiaya\FormEntriJenisBiaya.Designer.cs">
+      <DependentUpon>FormEntriJenisBiaya.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\JenisBiaya\FormListJenisBiaya.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\JenisBiaya\FormListJenisBiaya.Designer.cs">
+      <DependentUpon>FormListJenisBiaya.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Kebun\FormEntriKebun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Kebun\FormEntriKebun.Designer.cs">
+      <DependentUpon>FormEntriKebun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Kebun\FormListKebun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Kebun\FormListKebun.Designer.cs">
+      <DependentUpon>FormListKebun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Menu\FormMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Menu\FormMenu.Designer.cs">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Panen\FormEntriPanen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Panen\FormEntriPanen.Designer.cs">
+      <DependentUpon>FormEntriPanen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Panen\FormListPanen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Panen\FormListPanen.Designer.cs">
+      <DependentUpon>FormListPanen.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Pengeluaran\FormEntriPengeluaran.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Pengeluaran\FormEntriPengeluaran.Designer.cs">
+      <DependentUpon>FormEntriPengeluaran.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Pengeluaran\FormListPengeluaran.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Pengeluaran\FormListPengeluaran.Designer.cs">
+      <DependentUpon>FormListPengeluaran.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Pengguna\FormEntriPengguna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Pengguna\FormEntriPengguna.Designer.cs">
+      <DependentUpon>FormEntriPengguna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Pengguna\FormListPengguna.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Pengguna\FormListPengguna.Designer.cs">
+      <DependentUpon>FormListPengguna.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Tarif\FormEntriTarif.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Tarif\FormEntriTarif.Designer.cs">
+      <DependentUpon>FormEntriTarif.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Tarif\FormListTarif.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Tarif\FormListTarif.Designer.cs">
+      <DependentUpon>FormListTarif.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RoundedButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\JenisBiaya\FormEntriJenisBiaya.resx">
+      <DependentUpon>FormEntriJenisBiaya.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\JenisBiaya\FormListJenisBiaya.resx">
+      <DependentUpon>FormListJenisBiaya.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Kebun\FormEntriKebun.resx">
+      <DependentUpon>FormEntriKebun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Kebun\FormListKebun.resx">
+      <DependentUpon>FormListKebun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Menu\FormMenu.resx">
+      <DependentUpon>FormMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Panen\FormEntriPanen.resx">
+      <DependentUpon>FormEntriPanen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Panen\FormListPanen.resx">
+      <DependentUpon>FormListPanen.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Pengeluaran\FormEntriPengeluaran.resx">
+      <DependentUpon>FormEntriPengeluaran.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Pengeluaran\FormListPengeluaran.resx">
+      <DependentUpon>FormListPengeluaran.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Pengguna\FormEntriPengguna.resx">
+      <DependentUpon>FormEntriPengguna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Pengguna\FormListPengguna.resx">
+      <DependentUpon>FormListPengguna.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Tarif\FormEntriTarif.resx">
+      <DependentUpon>FormEntriTarif.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Tarif\FormListTarif.resx">
+      <DependentUpon>FormListTarif.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
